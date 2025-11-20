@@ -1,0 +1,51 @@
+CustomerID,Age,Gender,ProductCategory,PurchaseAmount,MonthlyIncome,ReviewText
+1,58,Male,Electronics,322.4,6069.62,Average
+2,48,Female,Home,444.73,3863.59,Average
+3,34,Female,Books,241.39,7816.58,
+4,62,Female,Electronics,68.6,7755.91,Good product
+5,27,Male,Home,359.49,,Love it
+6,40,Female,Home,382.78,4732.12,nan
+7,58,Male,Home,285.03,3455.71,Poor experience
+8,38,Female,Electronics,387.77,3351.46,Excellent quality
+9,42,Male,Electronics,251.96,1739.77,Excellent quality
+10,30,Female,Electronics,266.14,5462.17,Love it
+11,30,Male,Clothing,219.5,4767.41,Love it
+12,43,Male,Electronics,22.46,,Love it
+13,55,Female,Electronics,62.87,3311.2,Love it
+14,59,Male,Electronics,25.4,7403.73,Poor experience
+15,43,Female,Clothing,321.84,3057.15,Good product
+16,22,Female,Electronics,164.03,2441.82,Good product
+17,41,Female,Home,259.2,4681.44,Love it
+18,21,Female,Electronics,454.71,7906.73,Poor experience
+19,43,Female,Home,132.15,3073.36,Good product
+20,63,Female,Home,211.09,5868.88,Good product
+21,49,Female,Home,380.22,6450.53,Poor experience
+22,57,Female,Clothing,122.11,3044.64,Good product
+23,21,Female,Clothing,47.72,6233.41,Good product
+24,40,Female,Clothing,151.98,3890.59,
+25,52,Female,Electronics,89.0,5609.99,Poor experience
+26,31,Male,Home,465.55,5617.94,Poor experience
+27,41,Male,Clothing,405.98,4982.54,Excellent quality
+28,63,Female,Clothing,320.37,2086.88,Love it
+29,44,Female,Electronics,437.02,6929.47,Excellent quality
+30,68,Female,Clothing,403.8,3585.07,Excellent quality
+31,46,Female,Electronics,101.42,2712.37,Love it
+32,61,Female,Books,447.35,1765.04,Poor experience
+33,47,Female,Clothing,274.28,5340.8,
+34,35,Female,Books,405.65,5904.17,Poor experience
+35,34,Female,Electronics,449.08,1607.82,Average
+36,66,Male,Home,165.82,,Good product
+37,63,Female,Clothing,63.93,2972.22,
+38,22,Male,Electronics,121.69,5693.62,Excellent quality
+39,56,Female,Home,219.28,2633.38,Excellent quality
+40,26,Female,Home,410.83,5991.1,nan
+41,40,Male,Books,431.76,4013.78,Excellent quality
+42,28,Female,Electronics,13.41,7588.74,Love it
+43,58,Male,Home,260.27,2393.89,Poor experience
+44,37,Female,Clothing,214.53,3716.93,
+45,23,Female,Clothing,118.83,2237.58,Average
+46,44,Male,Books,68.73,7510.51,Average
+47,33,Female,Home,175.43,7202.71,Average
+48,69,Male,Electronics,472.03,3176.62,Good product
+49,28,Female,Clothing,168.37,5789.9,Love it
+50,45,Male,Home,264.21,6811.94,Excellent quality
